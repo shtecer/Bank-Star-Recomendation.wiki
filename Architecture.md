@@ -2,12 +2,19 @@
 
 ## 📂 Структура каталогов
 src/main/java/org/courseWork/
+
 │
+
 ├── controller/         — REST-контроллеры
+
 ├── service/            — бизнес-логика
+
 ├── rules/              — динамические правила
+
 ├── model/              — сущности доменной модели
+
 └── repository/         — SQL-репозитории
+
 
 ## 🧠 Основные компоненты
 ### RecommendationService
