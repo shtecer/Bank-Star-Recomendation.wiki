@@ -33,3 +33,4 @@ src/main/java/org/courseWork/
 4. Генерируется ProductOffer
 5. Записывается статистика
 6. Возвращается ответ клиенту
+<img width="2176" height="4556" alt="diagram" src="https://github.com/user-attachments/assets/4df65e7a-ff4b-47c7-a5df-c77b5522cca0" />
